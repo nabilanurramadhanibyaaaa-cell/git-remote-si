@@ -1,0 +1,4 @@
+PRAKTIKUM GIT REMOTE DAN GITHUB 
+
+Nama : Nabila Nur Ramadhani
+NPM : 241106051934
